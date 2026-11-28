@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Tabrez Ahmad
+# Hi there 👋, I'm Tabrez Ahmed
 
 ### ☕ Java Backend Developer | Software Development Enthusiast
 
